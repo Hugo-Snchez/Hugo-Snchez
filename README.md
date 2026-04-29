@@ -16,10 +16,11 @@ Desarrollador junior afincado en Cádiz (Andalucía). Recién titulado en **Desa
 **Backend e infra:** Node.js · Laravel · AWS S3
 **Herramientas:** Git · GitHub · Linux · VS Code
 
-## Proyectos
+## Proyectos destacados
 
-- **gym-app** — PWA personal para registrar rutinas de gimnasio (series, pesos, descansos). Funciona offline con IndexedDB y se instala en iPhone como app nativa.
-- *Próximamente: writeups de CTFs y proyectos de ciberseguridad.*
+- **[crm-laravel](https://github.com/Hugo-Snchez/crm-laravel)** — CRM de empresa con 5 módulos CRUD (clientes, productos, proveedores, ventas, compras). Laravel 11 + MySQL + AdminLTE.
+- **[ctf-writeups](https://github.com/Hugo-Snchez/ctf-writeups)** — cuaderno de writeups de retos CTF (TryHackMe, HackTheBox, picoCTF). En construcción durante el verano de 2026.
+- **gym-app** *(privado hasta terminar)* — PWA personal para registrar rutinas de gimnasio. Funciona offline con IndexedDB y se instala en iPhone como app nativa.
 
 ## Contacto
 
